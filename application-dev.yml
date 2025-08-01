@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: myapp
+  profiles:
+    active: dev
+
+server:
+  port: 8081
+
+app:
+  message: Hello from Dev Environment!
