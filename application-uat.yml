@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: myapp
+  profiles:
+    active: uat
+
+server:
+  port: 8083
+
+app:
+  message: Hello from UAT Environment!
