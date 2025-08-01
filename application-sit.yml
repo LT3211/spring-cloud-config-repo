@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: myapp
+  profiles:
+    active: sit
+
+server:
+  port: 8082
+
+app:
+  message: Hello from SIT Environment!
